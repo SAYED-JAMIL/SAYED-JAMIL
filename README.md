@@ -1,60 +1,130 @@
-# 👋 Hi, I'm Sayed Jamil
+<div align="center">
 
-### 💻 Full Stack Developer | Creative Problem Solver
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=13&duration=3500&pause=1200&color=9295C9&center=true&vCenter=true&width=500&lines=DESIGNING+IDEAS.+BUILDING+SOLUTIONS.;SOFTWARE+DEVELOPMENT+%2F+WEB+TECHNOLOGY;ALWAYS+LEARNING.+ALWAYS+CREATING." />
 
-Welcome to my GitHub profile!
+<br/><br/>
 
-I'm passionate about building modern, responsive, and user-friendly web applications. I enjoy learning new technologies, solving problems, and turning ideas into practical projects.
+# SAYED JAMIL
 
----
+### FULL STACK DEVELOPER
 
-## 🚀 About Me
+<br/>
 
-- 💻 Interested in Full Stack Development
-- 🌱 Continuously learning and improving my skills
-- 🎯 Focused on building real-world projects
-- 🧠 Interested in clean code and problem-solving
-- 🤝 Open to learning and collaboration
+<sub>CREATIVITY &nbsp; / &nbsp; CODE &nbsp; / &nbsp; TECHNOLOGY</sub>
 
----
+<br/><br/>
 
-## 🛠️ Technologies & Tools
+<img src="https://img.shields.io/badge/BASED_IN-BANGLADESH-7777A8?style=flat-square&labelColor=101018" />
+<img src="https://img.shields.io/badge/FOCUS-WEB_DEVELOPMENT-7777A8?style=flat-square&labelColor=101018" />
+<img src="https://img.shields.io/badge/MINDSET-ALWAYS_LEARNING-7777A8?style=flat-square&labelColor=101018" />
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<br/><br/>
+
+</div>
 
 ---
 
-## 📌 Featured Projects
+<div align="center">
 
-| Project | Description |
-|---|---|
-| Personal Portfolio | My professional portfolio website |
-| Console Quiz App | Quiz application built with C# |
-| Web Development Projects | HTML, CSS and JavaScript projects |
+## ABOUT ME
 
----
+Building things that make ideas useful.
 
-## 📊 GitHub Statistics
+</div>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+I'm a developer passionate about creating modern digital experiences and exploring the world of software engineering.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+I enjoy combining logical thinking with creative design to build websites and applications that are functional, intuitive and visually engaging.
 
----
-
-## 📫 Connect With Me
-
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: Add your LinkedIn URL
-- Email: Add your email address
+- Currently developing my skills in web development and C#.
+- Exploring frontend and backend technologies.
+- Interested in creative UI, problem-solving and software architecture.
+- Focused on learning through practical projects.
 
 ---
 
-### ✨ "Code. Create. Learn. Repeat."
+## THE TECHNOLOGY
 
-Thanks for visiting my profile!
+<div align="center">
+
+*LANGUAGES*
+
+<img src="https://skillicons.dev/icons?i=html,css,js,cs&theme=dark" />
+
+<br/><br/>
+
+*TOOLS & ENVIRONMENT*
+
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github&theme=dark" />
+
+</div>
+
+---
+
+## SELECTED PROJECTS
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PORTFOLIO_REPO&theme=transparent&hide_border=true&title_color=9B9BEA&text_color=C5C5D0&icon_color=9B9BEA" />
+</a>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_QUIZ_REPO&theme=transparent&hide_border=true&title_color=9B9BEA&text_color=C5C5D0&icon_color=9B9BEA" />
+</a>
+
+</div>
+
+---
+
+## GITHUB INSIGHTS
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent&title_color=9B9BEA&text_color=C5C5D0&icon_color=9B9BEA&rank_icon=github" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent&title_color=9B9BEA&text_color=C5C5D0" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=00000000&ring=9B9BEA&fire=9B9BEA&currStreakLabel=9B9BEA&sideLabels=C5C5D0&dates=888888" />
+
+</div>
+
+---
+
+## CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+
+</div>
+
+---
+
+<div align="center">
+
+## LET'S CONNECT
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-101018?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+<img src="https://img.shields.io/badge/LinkedIn-101018?style=for-the-badge&logo=linkedin&logoColor=9B9BEA" />
+</a>
+&nbsp;
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-101018?style=for-the-badge&logo=gmail&logoColor=9B9BEA" />
+</a>
+
+<br/><br/>
+
+<sub>THANK YOU FOR VISITING MY PROFILE.</sub>
+
+<br/>
+
+<sub>© SAYED JAMIL · BUILT WITH CURIOSITY.</sub>
+
+</div>
